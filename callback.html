@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clip — 認可完了</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}
+  h1{color:#fe2c55} code{background:#f4f4f4;padding:12px;display:block;word-break:break-all;border-radius:8px}
+</style>
+</head>
+<body>
+<h1>認可が完了しました</h1>
+<p>このページのURL全体をコピーして、ターミナル (<code style="display:inline;padding:2px 6px">--login</code> コマンド) に貼り付けてください。</p>
+<p>現在のURL:</p>
+<code id="u"></code>
+<button onclick="navigator.clipboard.writeText(location.href)" style="margin-top:12px;padding:10px 20px;font-size:1em;cursor:pointer">URLをコピー</button>
+<script>document.getElementById("u").textContent = location.href;</script>
+</body>
+</html>
